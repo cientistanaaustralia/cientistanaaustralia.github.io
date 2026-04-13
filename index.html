@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cientista na Austrália</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+      background: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+    .page {
+      max-width: 420px;
+      width: 100%;
+      padding: 48px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2.5px solid #2d6a2d;
+      margin-bottom: 20px;
+      background: #2d6a2d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .flag-row { display: flex; gap: 6px; margin-bottom: 18px; font-size: 20px; }
+    .name {
+      font-size: 20px;
+      font-weight: 600;
+      color: #1a1a1a;
+      letter-spacing: -0.3px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .positioning {
+      background: #f7fbf7;
+      border: 1px solid #d0e8d0;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      width: 100%;
+      text-align: center;
+    }
+    .pos-main {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a1a1a;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .pos-sub { font-size: 12px; color: #555; line-height: 1.6; }
+    .pos-highlight { color: #2d6a2d; font-weight: 500; }
+    .tag-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 28px;
+      margin-top: 4px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid;
+    }
+    .tag-green { background: #f0f7f0; color: #2d6a2d; border-color: #d0e8d0; }
+    .tag-gold  { background: #fffbf0; color: #7a5c00; border-color: #e8d88a; }
+    .tag-gray  { background: #f5f5f5; color: #555;    border-color: #ddd; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #fff8e1;
+      color: #7a5c00;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      border: 1px solid #e8d88a;
+    }
+    .dot { width: 6px; height: 6px; border-radius: 50%; background: #c9a800; display: inline-block; }
+    .divider {
+      width: 36px;
+      height: 2px;
+      background: linear-gradient(90deg, #2d6a2d, #c9a800);
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+    .links { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 13px;
+      border: 1.5px solid #e8e8e8;
+      background: #fff;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.18s, background 0.18s, transform 0.18s;
+    }
+    .link-btn:hover { border-color: #2d6a2d; background: #f7fbf7; transform: translateY(-1px); }
+    .icon-box {
+      width: 36px; height: 36px; border-radius: 9px;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .icon-box svg { width: 18px; height: 18px; }
+    .ig { background: #fce4ec; }
+    .yt { background: #fdecea; }
+    .tt { background: #e8f5e9; }
+    .wa { background: #e8f5e9; }
+    .em { background: #f3e5f5; }
+    .link-label { flex: 1; }
+    .link-sub { font-size: 11px; color: #999; font-weight: 400; margin-top: 1px; }
+    .arrow { color: #ccc; font-size: 16px; }
+    .footer { margin-top: 44px; font-size: 11px; color: #bbb; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- LOGO: substitua "logo.png" pelo nome do seu arquivo de imagem -->
+  <div class="logo-wrap">
+    <img src="logo.png" alt="Cientista na Austrália"
+         onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size:38px\'>🦘</span>'"/>
+  </div>
+
+  <div class="flag-row">🇧🇷 🇦🇺</div>
+
+  <div class="name">Cientista na Austrália</div>
+
+  <div class="positioning">
+    <div class="pos-main">Para cientistas brasileiros que querem<br>construir carreira na Austrália</div>
+    <div class="pos-sub">Estratégia real, <span class="pos-highlight">sem romantização</span></div>
+  </div>
+
+  <div class="tag-row">
+    <span class="tag tag-green">Vistos</span>
+    <span class="tag tag-gold">Primeiros jobs</span>
+    <span class="tag tag-gray">Cursos</span>
+    <span class="tag tag-green">Pós-graduação</span>
+    <span class="tag tag-gold">Bolsa de estudos</span>
+  </div>
+
+  <div class="badge"><span class="dot"></span> Consultorias abertas</div>
+  <div class="divider"></div>
+
+  <div class="links">
+
+    <a class="link-btn" href="https://www.instagram.com/cientistanaaustralia" target="_blank">
+      <div class="icon-box ig">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2" y="2" width="20" height="20" rx="6" stroke="#e91e63" stroke-width="1.8"/>
+          <circle cx="12" cy="12" r="4.5" stroke="#e91e63" stroke-width="1.8"/>
+          <circle cx="17.5" cy="6.5" r="1.2" fill="#e91e63"/>
+        </svg>
+      </div>
+      <div class="link-label">Instagram<div class="link-sub">@cientistanaaustralia</div></div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link-btn" href="https://www.youtube.com/@CientistanaAustralia" target="_blank">
+      <div class="icon-box yt">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2" y="5" width="20" height="14" rx="4" stroke="#e53935" stroke-width="1.8"/>
+          <path d="M10 9l5 3-5 3V9z" fill="#e53935"/>
+        </svg>
+      </div>
+      <div class="link-label">YouTube<div class="link-sub">@CientistanaAustralia</div></div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link-btn" href="https://www.tiktok.com/@cientista.na.australia" target="_blank">
+      <div class="icon-box tt">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="link-label">TikTok<div class="link-sub">@cientista.na.australia</div></div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link-btn" href="https://wa.me/61475608578" target="_blank">
+      <div class="icon-box wa">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" stroke="#25D366" stroke-width="1.8"/>
+          <path d="M8 13.5c1.5 2 4 2.5 6 1.5l2 1-1-2c1-1.5 1-4-1-5.5C12 7 8.5 8 8 11c-.2 1 0 1.8 0 2.5z" stroke="#25D366" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="link-label">WhatsApp<div class="link-sub">Fale comigo</div></div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link-btn" href="mailto:cientistanaaustralia@gmail.com">
+      <div class="icon-box em">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2" y="5" width="20" height="14" rx="3" stroke="#8e24aa" stroke-width="1.8"/>
+          <path d="M2 8l10 7 10-7" stroke="#8e24aa" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="link-label">E-mail<div class="link-sub">cientistanaaustralia@gmail.com</div></div>
+      <span class="arrow">›</span>
+    </a>
+
+  </div>
+
+  <div class="footer">cientistanaaustralia · 2025</div>
+</div>
+</body>
+</html>
